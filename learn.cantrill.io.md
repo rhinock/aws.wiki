@@ -10,3 +10,5 @@
     - [Ethernet frame](https://en.wikipedia.org/wiki/Ethernet_frame)
     - [EtherType](https://en.wikipedia.org/wiki/EtherType)
     - [Carrier-sense multiple access with collision detection](https://en.wikipedia.org/wiki/Carrier-sense_multiple_access_with_collision_detection)
+  - [Layer 2 - DataLink - PART2](https://learn.cantrill.io/courses/2022818/lectures/45636954)
+    - [Carrier wave](https://en.wikipedia.org/wiki/Carrier_wave)
