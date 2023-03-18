@@ -12,3 +12,7 @@
     - [Carrier-sense multiple access with collision detection](https://en.wikipedia.org/wiki/Carrier-sense_multiple_access_with_collision_detection)
   - [Layer 2 - DataLink - PART2](https://learn.cantrill.io/courses/2022818/lectures/45636954)
     - [Carrier wave](https://en.wikipedia.org/wiki/Carrier_wave)
+  - [Layer 3 - Network - PART1](https://learn.cantrill.io/courses/2022818/lectures/45636948)
+    - [Point-to-Point Protocol](https://en.wikipedia.org/wiki/Point-to-Point_Protocol)
+    - [Multiprotocol Label Switching](https://en.wikipedia.org/wiki/Multiprotocol_Label_Switching)
+    - [Asynchronous Transfer Mode](https://en.wikipedia.org/wiki/Asynchronous_Transfer_Mode)
