@@ -1,9 +1,9 @@
 # [learn.cantrill.io](https://learn.cantrill.io/)
 
-- [Tech Fundamentals](https://learn.cantrill.io/courses/enrolled/2022818)
-  - [Connect with me and join the community](https://learn.cantrill.io/courses/2022818/lectures/45636987)
-  - OSI 7-Layer Networking Model
-    - [OSI Model Introduction](https://learn.cantrill.io/courses/2022818/lectures/45700383)
-    - [Layer 1 - Physical](https://learn.cantrill.io/courses/2022818/lectures/45636946)
-    - [Layer 2 - DataLink - PART1](https://learn.cantrill.io/courses/2022818/lectures/45636947)
-      - [MAC address](https://en.wikipedia.org/wiki/MAC_address)
+## [Tech Fundamentals](https://learn.cantrill.io/courses/enrolled/2022818)
+- [Connect with me and join the community](https://learn.cantrill.io/courses/2022818/lectures/45636987)
+- OSI 7-Layer Networking Model
+  - [OSI Model Introduction](https://learn.cantrill.io/courses/2022818/lectures/45700383)
+  - [Layer 1 - Physical](https://learn.cantrill.io/courses/2022818/lectures/45636946)
+  - [Layer 2 - DataLink - PART1](https://learn.cantrill.io/courses/2022818/lectures/45636947)
+    - [MAC address](https://en.wikipedia.org/wiki/MAC_address)
