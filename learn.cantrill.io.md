@@ -19,3 +19,7 @@
   - [Layer 3 - Network - PART2](https://learn.cantrill.io/courses/2022818/lectures/45636953)
   - [Layer 3 - Network - PART3](https://learn.cantrill.io/courses/2022818/lectures/45636951)
   - [Layer 4&5 - Transport & Session - PART1](https://learn.cantrill.io/courses/2022818/lectures/45636950)
+  - [Layer 4&5 - Transport & Session - PART2](https://learn.cantrill.io/courses/2022818/lectures/45636949)
+    - [Access-control list](https://en.wikipedia.org/wiki/Access-control_list)
+      - [network ACL (NACL)](https://wa.aws.amazon.com/wellarchitected/2020-07-02T19-33-23/wat.concept.network-acl.en.html#:~:text=network%20ACL%20(NACL),network%20ACL%20at%20a%20time.)
+        - [Control traffic to subnets using Network ACLs](https://docs.aws.amazon.com/vpc/latest/userguide/vpc-network-acls.html)
