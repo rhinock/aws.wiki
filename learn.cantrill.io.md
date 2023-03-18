@@ -18,3 +18,4 @@
     - [Asynchronous Transfer Mode](https://en.wikipedia.org/wiki/Asynchronous_Transfer_Mode)
   - [Layer 3 - Network - PART2](https://learn.cantrill.io/courses/2022818/lectures/45636953)
   - [Layer 3 - Network - PART3](https://learn.cantrill.io/courses/2022818/lectures/45636951)
+  - [Layer 4&5 - Transport & Session - PART1](https://learn.cantrill.io/courses/2022818/lectures/45636950)
