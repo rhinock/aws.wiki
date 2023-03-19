@@ -39,3 +39,4 @@
     - [IEEE 802.1Q](https://en.wikipedia.org/wiki/IEEE_802.1Q)
     - [IEEE 802.1ad](https://en.wikipedia.org/wiki/IEEE_802.1ad)
     - [AWS Direct Connect](https://docs.aws.amazon.com/whitepapers/latest/aws-vpc-connectivity-options/aws-direct-connect.html)
+  - [Decimal to Binary Conversion (IP Addressing)](https://learn.cantrill.io/courses/2022818/lectures/45641773)
