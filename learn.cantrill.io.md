@@ -27,3 +27,4 @@
   - [Network Address Translation (NAT) - PART1](https://learn.cantrill.io/courses/2022818/lectures/45661882)
     - [Connect to the internet using an internet gateway](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_Internet_Gateway.html)
     - [NAT gateways](https://docs.aws.amazon.com/vpc/latest/userguide/vpc-nat-gateway.html)
+  - [Network Address Translation (NAT) - PART2](https://learn.cantrill.io/courses/2022818/lectures/45661883)
