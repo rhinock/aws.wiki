@@ -24,4 +24,6 @@
       - [network ACL (NACL)](https://wa.aws.amazon.com/wellarchitected/2020-07-02T19-33-23/wat.concept.network-acl.en.html#:~:text=network%20ACL%20(NACL),network%20ACL%20at%20a%20time.)
         - [Control traffic to subnets using Network ACLs](https://docs.aws.amazon.com/vpc/latest/userguide/vpc-network-acls.html)
 - Other Networking (MORE COMING SOON)
-  - TODO: [Network Address Translation (NAT) - PART1](https://learn.cantrill.io/courses/2022818/lectures/45661882)
+  - [Network Address Translation (NAT) - PART1](https://learn.cantrill.io/courses/2022818/lectures/45661882)
+    - [Connect to the internet using an internet gateway](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_Internet_Gateway.html)
+    - [NAT gateways](https://docs.aws.amazon.com/vpc/latest/userguide/vpc-nat-gateway.html)
