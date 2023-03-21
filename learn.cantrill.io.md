@@ -42,3 +42,4 @@
   - [Decimal to Binary Conversion (IP Addressing)](https://learn.cantrill.io/courses/2022818/lectures/45641773)
   - [SSL & TLS](https://learn.cantrill.io/courses/2022818/lectures/45660745)
   - [Border Gateway Protocol (BGP) 101](https://learn.cantrill.io/courses/2022818/lectures/45660748)
+  - [Stateful vs Stateless Firewalls](https://learn.cantrill.io/courses/2022818/lectures/45660747)
