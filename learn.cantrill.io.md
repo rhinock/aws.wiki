@@ -51,3 +51,7 @@
     - [Internet Key Exchange](https://en.wikipedia.org/wiki/Internet_Key_Exchange)
     - [Security association](https://en.wikipedia.org/wiki/Security_association)
     - [Diffie–Hellman key exchange](https://en.wikipedia.org/wiki/Diffie%E2%80%93Hellman_key_exchange)
+  - [Fibre Optic Cable 101](https://learn.cantrill.io/courses/2022818/lectures/45682862)
+    - [Electromagnetic interference](https://en.wikipedia.org/wiki/Electromagnetic_interference)
+    - [Fiber Optic Cable Types – Multimode and Single Mode](https://www.rfindustries.com/pdfs/articles/Fiber-Optic-Cable-Types-V2.pdf)
+    - [Small Form-factor Pluggable](https://en.wikipedia.org/wiki/Small_Form-factor_Pluggable)
