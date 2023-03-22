@@ -46,3 +46,8 @@
   - [JumboFrames](https://learn.cantrill.io/courses/2022818/lectures/45660746)
     - [What is a transit gateway?](https://docs.aws.amazon.com/vpc/latest/tgw/what-is-transit-gateway.html)
   - [Layer 7 Firewalls](https://learn.cantrill.io/courses/2022818/lectures/45643318)
+  - [IP Sec VPN Fundamentals](https://learn.cantrill.io/courses/2022818/lectures/45662396)
+    - [IPsec](https://en.wikipedia.org/wiki/IPsec)
+    - [Internet Key Exchange](https://en.wikipedia.org/wiki/Internet_Key_Exchange)
+    - [Security association](https://en.wikipedia.org/wiki/Security_association)
+    - [Diffie–Hellman key exchange](https://en.wikipedia.org/wiki/Diffie%E2%80%93Hellman_key_exchange)
