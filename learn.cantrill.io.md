@@ -45,3 +45,4 @@
   - [Stateful vs Stateless Firewalls](https://learn.cantrill.io/courses/2022818/lectures/45660747)
   - [JumboFrames](https://learn.cantrill.io/courses/2022818/lectures/45660746)
     - [What is a transit gateway?](https://docs.aws.amazon.com/vpc/latest/tgw/what-is-transit-gateway.html)
+  - [Layer 7 Firewalls](https://learn.cantrill.io/courses/2022818/lectures/45643318)
