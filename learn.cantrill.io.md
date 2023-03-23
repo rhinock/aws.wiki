@@ -65,3 +65,5 @@
     - [RC5](https://en.wikipedia.org/wiki/RC5)
     - [RC6](https://en.wikipedia.org/wiki/RC6)
   - [Encryption 101 - PART2](https://learn.cantrill.io/courses/2022818/lectures/45641125)
+  - [Envelope Encryption](https://learn.cantrill.io/courses/2022818/lectures/45640673)
+    - [Glossary of cryptographic keys](https://en.wikipedia.org/wiki/Glossary_of_cryptographic_keys)
