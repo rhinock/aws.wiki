@@ -74,3 +74,5 @@
     - [Cryptography API: Next Generation](https://learn.microsoft.com/en-us/windows/win32/seccng/cng-portal)
     - [Public key infrastructure](https://en.wikipedia.org/wiki/Public_key_infrastructure)
   - [Hash Functions & Hashing](https://learn.cantrill.io/courses/2022818/lectures/45637122)
+  - [Digital Signatures](https://learn.cantrill.io/courses/2022818/lectures/45637121)
+    - [Domain Name System Security Extensions](https://en.wikipedia.org/wiki/Domain_Name_System_Security_Extensions)
