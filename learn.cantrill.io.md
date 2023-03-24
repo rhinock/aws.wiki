@@ -77,4 +77,4 @@
   - [Digital Signatures](https://learn.cantrill.io/courses/2022818/lectures/45637121)
     - [Domain Name System Security Extensions](https://en.wikipedia.org/wiki/Domain_Name_System_Security_Extensions)
 - DNS & DNSSEC
-  - [DNS #1 - What does DNS do]
+  - [DNS #1 - What does DNS do](https://learn.cantrill.io/courses/2022818/lectures/45637095)
