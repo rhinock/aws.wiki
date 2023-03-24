@@ -84,3 +84,5 @@
     - [Top-level domain](https://en.wikipedia.org/wiki/Top-level_domain)
     - [Verisign](https://en.wikipedia.org/wiki/Verisign)
     - [Domain Name System](https://en.wikipedia.org/wiki/Domain_Name_System)
+  - [DNS #3 - How DNS actually works ... walking the tree](https://learn.cantrill.io/courses/2022818/lectures/45637092)
+    - [CNAME record](https://en.wikipedia.org/wiki/CNAME_record)
