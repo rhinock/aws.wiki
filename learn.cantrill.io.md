@@ -86,3 +86,6 @@
     - [Domain Name System](https://en.wikipedia.org/wiki/Domain_Name_System)
   - [DNS #3 - How DNS actually works ... walking the tree](https://learn.cantrill.io/courses/2022818/lectures/45637092)
     - [CNAME record](https://en.wikipedia.org/wiki/CNAME_record)
+  - [DNS #4 - What happens when a domain is registered?](https://learn.cantrill.io/courses/2022818/lectures/45637098)
+    - [Amazon Route 53](https://en.wikipedia.org/wiki/Amazon_Route_53)
+    - [Registering a new domain](https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/domain-register.html)
