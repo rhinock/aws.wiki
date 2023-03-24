@@ -73,3 +73,4 @@
     - [Java Cryptography Extension](https://en.wikipedia.org/wiki/Java_Cryptography_Extension)
     - [Cryptography API: Next Generation](https://learn.microsoft.com/en-us/windows/win32/seccng/cng-portal)
     - [Public key infrastructure](https://en.wikipedia.org/wiki/Public_key_infrastructure)
+  - [Hash Functions & Hashing](https://learn.cantrill.io/courses/2022818/lectures/45637122)
