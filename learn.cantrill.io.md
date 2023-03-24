@@ -78,3 +78,9 @@
     - [Domain Name System Security Extensions](https://en.wikipedia.org/wiki/Domain_Name_System_Security_Extensions)
 - DNS & DNSSEC
   - [DNS #1 - What does DNS do](https://learn.cantrill.io/courses/2022818/lectures/45637095)
+  - [DNS #2 - Why does DNS need a complex architecture](https://learn.cantrill.io/courses/2022818/lectures/45637097)
+    - [ICANN](https://en.wikipedia.org/wiki/ICANN)
+    - [Internet Assigned Numbers Authority](https://en.wikipedia.org/wiki/Internet_Assigned_Numbers_Authority)
+    - [Top-level domain](https://en.wikipedia.org/wiki/Top-level_domain)
+    - [Verisign](https://en.wikipedia.org/wiki/Verisign)
+    - [Domain Name System](https://en.wikipedia.org/wiki/Domain_Name_System)
