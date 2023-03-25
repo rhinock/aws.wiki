@@ -106,3 +106,5 @@
 - Backups & DR (MORE COMING SOON)
   - [Recovery Point Objective (RPO) & Recovery Time Objective (RTO)](https://learn.cantrill.io/courses/2022818/lectures/45637149)
     - [Disaster recovery](https://en.wikipedia.org/wiki/Disaster_recovery)
+- Data Formats & Configuration Formats (MORE COMING SOON)
+  - [YAML aint markup language (YAML) 101](https://learn.cantrill.io/courses/2022818/lectures/45642049)
