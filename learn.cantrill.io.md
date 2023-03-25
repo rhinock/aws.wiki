@@ -109,3 +109,9 @@
 - Data Formats & Configuration Formats (MORE COMING SOON)
   - [YAML aint markup language (YAML) 101](https://learn.cantrill.io/courses/2022818/lectures/45642049)
   - [Javascript Object Notation (JSON) 101](https://learn.cantrill.io/courses/2022818/lectures/45642050)
+- Cloud Computing 101
+  - [What is Cloud Computing?](https://learn.cantrill.io/courses/2022818/lectures/45718076)
+    - [The NIST Definition of Cloud Computing](https://csrc.nist.gov/publications/detail/sp/800-145/final)
+  - [Public vs Private vs Multi vs Hybrid Cloud ..](https://learn.cantrill.io/courses/2022818/lectures/45718077)
+  - [Cloud Service Models (IAAS, PAAS, SAAS)](https://learn.cantrill.io/courses/2022818/lectures/45718075)
+    - [Data center](https://en.wikipedia.org/wiki/Data_center)
