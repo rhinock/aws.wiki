@@ -1,3 +1,10 @@
 # [LearnCantrill](https://www.youtube.com/c/learncantrill)
 - [AWS Fundamentals](https://www.youtube.com/playlist?list=PLTk5ZYSbd9Mjb-NyMe6SRnq7a7MvYT-UZ)
   - [AWS Public vs Private Services](https://www.youtube.com/watch?v=OJSVtgZrVsg&list=PLTk5ZYSbd9Mjb-NyMe6SRnq7a7MvYT-UZ&index=1)
+  - [Regional and Global AWS Architecture](https://www.youtube.com/watch?v=WFiMqGDUefw&list=PLTk5ZYSbd9Mjb-NyMe6SRnq7a7MvYT-UZ&index=2)
+    - [Content delivery network](https://en.wikipedia.org/wiki/Content_delivery_network)
+    - [Amazon Route 53](https://aws.amazon.com/ru/route53/)
+    - [What is a virtual private cloud (VPC)?](https://www.cloudflare.com/learning/cloud/what-is-a-virtual-private-cloud)
+    - [Amazon Elastic Block Store (Amazon EBS)](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/AmazonEBS.html)
+    - [Amazon Elastic File System](https://aws.amazon.com/efs/?nc1=h_ls)
+  - [TODO: AWS Accounts - What they are & how to use them]
