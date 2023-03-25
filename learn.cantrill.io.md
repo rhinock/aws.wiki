@@ -89,3 +89,6 @@
   - [DNS #4 - What happens when a domain is registered?](https://learn.cantrill.io/courses/2022818/lectures/45637098)
     - [Amazon Route 53](https://en.wikipedia.org/wiki/Amazon_Route_53)
     - [Registering a new domain](https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/domain-register.html)
+  - [ DNSSEC #1 - Why do we need DNSSEC](https://learn.cantrill.io/courses/2022818/lectures/45637096)
+    - [dig (command)](https://en.wikipedia.org/wiki/Dig_(command))
+    - [RRSIG Resource Record](https://de.wikipedia.org/wiki/RRSIG_Resource_Record)
