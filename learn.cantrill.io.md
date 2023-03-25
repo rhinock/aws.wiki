@@ -103,3 +103,6 @@
     - [The DNSSEC Root Signing Ceremony](https://www.cloudflare.com/dns/dnssec/root-signing-ceremony/)
 - Containers & Virtualization (MORE COMING SOON)
   - [Kubernetes 101](https://learn.cantrill.io/courses/2022818/lectures/45640670)
+- Backups & DR (MORE COMING SOON)
+  - [Recovery Point Objective (RPO) & Recovery Time Objective (RTO)](https://learn.cantrill.io/courses/2022818/lectures/45637149)
+    - [Disaster recovery](https://en.wikipedia.org/wiki/Disaster_recovery)
