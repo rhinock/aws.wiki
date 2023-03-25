@@ -108,3 +108,4 @@
     - [Disaster recovery](https://en.wikipedia.org/wiki/Disaster_recovery)
 - Data Formats & Configuration Formats (MORE COMING SOON)
   - [YAML aint markup language (YAML) 101](https://learn.cantrill.io/courses/2022818/lectures/45642049)
+  - [Javascript Object Notation (JSON) 101](https://learn.cantrill.io/courses/2022818/lectures/45642050)
