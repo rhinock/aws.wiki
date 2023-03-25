@@ -99,3 +99,5 @@
     - [Key Signing Key (KSK)](https://csrc.nist.gov/glossary/term/key_signing_key)
   - [DNSSEC #3 - DNSSEC Chain of Trust](https://learn.cantrill.io/courses/2022818/lectures/45637094)
     - [What are the DNSKEY and DS records?](https://www.cloudflare.com/learning/dns/dns-records/dnskey-ds-records/)
+  - [DNSSEC #4 - DNSSEC Root Signing Ceremony](https://learn.cantrill.io/courses/2022818/lectures/45637100)
+    - [The DNSSEC Root Signing Ceremony](https://www.cloudflare.com/dns/dnssec/root-signing-ceremony/)
