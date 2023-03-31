@@ -7,4 +7,4 @@
     - [What is a virtual private cloud (VPC)?](https://www.cloudflare.com/learning/cloud/what-is-a-virtual-private-cloud)
     - [Amazon Elastic Block Store (Amazon EBS)](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/AmazonEBS.html)
     - [Amazon Elastic File System](https://aws.amazon.com/efs/?nc1=h_ls)
-  - [TODO: AWS Accounts - What they are & how to use them]
+  - [AWS Accounts - What they are & how to use them](https://www.youtube.com/watch?v=FuoVr7O3uBg&list=PLTk5ZYSbd9Mjb-NyMe6SRnq7a7MvYT-UZ&index=3)
