@@ -1,3 +1,18 @@
 # [AWS Cloud Practitioner Essentials](https://explore.skillbuilder.aws/learn/course/134/play/62437/aws-cloud-practitioner-essentials)
 - Directions
-- TODO: Introduction to AWS Cloud Practitioner Essentials
+- Introduction to AWS Cloud Practitioner Essentials
+- MODULE 1: INTRIDUCTION TO AMAZON WEB SERVICES
+  - Module 1 introduction
+  - Cloud computing
+    - [AWS glossary](https://docs.aws.amazon.com/general/latest/gr/glos-chap.html)
+    - [Whitepaper: Overview of Amazon Web Services](https://d0.awsstatic.com/whitepapers/aws-overview.pdf)
+    - [AWS Cloud Essentials](https://aws.amazon.com/getting-started/cloud-essentials/)
+      - [Cloud Computing with AWS](https://aws.amazon.com/what-is-aws/?pg=cloudessentials)
+      - [Amazon Web Services Cloud](https://docs.aws.amazon.com/whitepapers/latest/aws-overview/amazon-web-services-cloud-platform.html)
+      - [Deploy a LAMP Web App on Amazon Lightsail](https://aws.amazon.com/getting-started/guides/deploy-lamp-lightsail/?pg=cloudessentials)
+      - [Types of cloud computing](https://docs.aws.amazon.com/whitepapers/latest/aws-overview/types-of-cloud-computing.html?pg=cloudessentials)
+      - ...
+    - [AWS Fundamentals: Overview](https://aws.amazon.com/getting-started/fundamentals-overview/)
+    - [What is cloud computing?](https://aws.amazon.com/what-is-cloud-computing/)
+    - [Types of cloud computing](https://aws.amazon.com/types-of-cloud-computing/)
+    - [Cloud computing with AWS](https://aws.amazon.com/what-is-aws/)
