@@ -17,3 +17,9 @@
     - [Types of cloud computing](https://aws.amazon.com/types-of-cloud-computing/)
     - [Cloud computing with AWS](https://aws.amazon.com/what-is-aws/)
   - Module 1 quiz
+- MODULE 2: COMPUTE IN THE CLOUD
+  - Module 2 introduction
+  - Amazon EC2 instance types
+  - Amazon EC2 pricing
+  - Scaling Amazon EC2
+  - TODO: Directing traffic with Elastic Load Balancing
