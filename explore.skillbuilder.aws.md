@@ -48,4 +48,25 @@
     - [Amazon EC2 Auto Scaling](https://aws.amazon.com/ec2/autoscaling)
     - [Amazon EKS](https://aws.amazon.com/eks)
 - MODULE 3: GLOBAL INFRASTRUCTURE AND RELIABILITY
-  - TODO: Module 3 introduction
+  - Module 3 introduction
+  - AWS global infrastructure
+    - [AWS global infrastructure](https://aws.amazon.com/about-aws/global-infrastructure)
+    - [Regions and Availability Zones](https://aws.amazon.com/about-aws/global-infrastructure/regions_az)
+  - Edge locations
+  - How to provision AWS resources
+  - Module 3 summary
+    - [Global Infrastructure](https://aws.amazon.com/about-aws/global-infrastructure/)
+    - [Interactive map of the AWS Global Infrastructure](https://www.infrastructure.aws/)
+    - [Regions and Availability Zones](https://aws.amazon.com/about-aws/global-infrastructure/regions_az)
+    - [AWS Networking and Content Delivery Blog](https://aws.amazon.com/blogs/networking-and-content-delivery/)
+    - [Tools to Build on AWS](https://aws.amazon.com/tools/)
+    - [AWS Customer Stories: Content Delivery](https://aws.amazon.com/solutions/case-studies/?customer-references-cards.sort-by=item.additionalFields.publishedDate&customer-references-cards.sort-order=desc&awsf.customer-references-location=*all&awsf.customer-references-segment=*all&awsf.customer-references-product=product%23vpc%7Cproduct%23api-gateway%7Cproduct%23cloudfront%7Cproduct%23route53%7Cproduct%23directconnect%7Cproduct%23elb&awsf.customer-references-category=category%23content-delivery)
+  - Module 3 quiz
+    - [AWS global infrastructure](https://aws.amazon.com/about-aws/global-infrastructure)
+    - [Regions and Availability Zones](https://aws.amazon.com/about-aws/global-infrastructure/regions_az)
+    - [Choosing Regions and Availability Zones](https://docs.aws.amazon.com/AmazonElastiCache/latest/mem-ug/RegionsAndAZs.html)
+    - [Amazon CloudFront](https://aws.amazon.com/cloudfront)
+    - [mazon CloudFront infrastructure](https://aws.amazon.com/cloudfront/features/?nc=sn&loc=2#Amazon_CloudFront_Infrastructure)
+    - [AWS Outposts](https://aws.amazon.com/outposts/)
+- MODULE 4: NETWORKING
+  - TODO: Module 4 introduction
