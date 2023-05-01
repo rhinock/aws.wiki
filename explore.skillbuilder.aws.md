@@ -69,4 +69,28 @@
     - [mazon CloudFront infrastructure](https://aws.amazon.com/cloudfront/features/?nc=sn&loc=2#Amazon_CloudFront_Infrastructure)
     - [AWS Outposts](https://aws.amazon.com/outposts/)
 - MODULE 4: NETWORKING
-  - TODO: Module 4 introduction
+  - Module 4 introduction
+  - Connectivity to AWS
+    - [Amazon Virtual Private Cloud (Amazon VPC)](https://aws.amazon.com/vpc/)
+    - [AWS Direct Connect](https://aws.amazon.com/directconnect/)
+  - Subnets and network access control lists
+    - [network access control list (ACL)](https://docs.aws.amazon.com/vpc/latest/userguide/vpc-network-acls.html)
+    - [security group](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_SecurityGroups.html)
+    - [Network ACLs](https://docs.aws.amazon.com/vpc/latest/userguide/vpc-network-acls.html)
+  - Global Networking
+    - [Amazon Route 53](https://aws.amazon.com/route53)
+  - Module 4 summary
+    - [Networking and Content Delivery on AWS](https://aws.amazon.com/products/networking)
+    - [AWS Networking & Content Delivery Blog](https://aws.amazon.com/blogs/networking-and-content-delivery/)
+    - [Amazon Virtual Private Cloud](https://aws.amazon.com/vpc)
+    - [What is Amazon VPC?](https://docs.aws.amazon.com/vpc/latest/userguide/what-is-amazon-vpc.html)
+    - [How Amazon VPC works](https://docs.aws.amazon.com/vpc/latest/userguide/how-it-works.html)
+  - Module 4 quiz
+    - [Amazon VPC](https://aws.amazon.com/vpc)
+    - [VPCs and subnets](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_Subnets.html)
+    - [AWS Direct Connect](https://aws.amazon.com/directconnect)
+    - [Security groups for your VPC](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_SecurityGroups.html)
+    - [Internet gateways](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_Internet_Gateway.html)
+    - [Amazon Route 53](https://aws.amazon.com/route53)
+- MODULE 5: STORAGE AND DATABASES
+  - TODO: Module 5 introduction
