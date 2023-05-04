@@ -1,7 +1,7 @@
 # [AWS Cloud Practitioner Essentials](https://explore.skillbuilder.aws/learn/course/134/play/62437/aws-cloud-practitioner-essentials)
 - Directions
 - Introduction to AWS Cloud Practitioner Essentials
-- MODULE 1: INTRIDUCTION TO AMAZON WEB SERVICES
+- MODULE 1: INTRODUCTION TO AMAZON WEB SERVICES
   - Module 1 introduction
   - Cloud computing
     - [AWS glossary](https://docs.aws.amazon.com/general/latest/gr/glos-chap.html)
