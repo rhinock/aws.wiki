@@ -93,4 +93,50 @@
     - [Internet gateways](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_Internet_Gateway.html)
     - [Amazon Route 53](https://aws.amazon.com/route53)
 - MODULE 5: STORAGE AND DATABASES
-  - TODO: Module 5 introduction
+  - Module 5 introduction
+  - Instance stores and Amazon Elastic Block Store (Amazon EBS)
+    - [instance store](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/InstanceStorage.html)
+    - [Amazon Elastic Block Store (Amazon EBS)](https://aws.amazon.com/ebs)
+    - [EBS snapshot](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/EBSSnapshots.html)
+  - Amazon Simple Storage Service (Amazon S3)
+    - [Amazon Simple Storage Service (Amazon S3)](https://aws.amazon.com/s3/)
+    - [a range of storage classes](https://aws.amazon.com/s3/storage-classes)
+  - Amazon Elastic File System (Amazon EFS)
+    - [Amazon Elastic File System (Amazon EFS)](https://aws.amazon.com/efs/)
+  - Amazon Relational Database Service (Amazon RDS)
+    - [Amazon Relational Database Service (Amazon RDS)](https://aws.amazon.com/rds/)
+    - [Amazon Aurora](https://aws.amazon.com/rds/aurora/)
+  - Amazon DynamoDB
+    - [Amazon DynamoDB](https://aws.amazon.com/dynamodb/)
+  - Amazon Redshift
+    - [Amazon Redshift](https://aws.amazon.com/redshift)
+  - AWS Database Migration Service
+    - [AWS Database Migration Service (AWS DMS)](https://aws.amazon.com/dms/)
+    - [The source and target databases](https://aws.amazon.com/dms/resources)
+  - Additional database services
+    - [Amazon DocumentDB](https://aws.amazon.com/documentdb)
+    - [Amazon Neptune](https://aws.amazon.com/neptune)
+    - [Amazon Quantum Ledger Database (Amazon QLDB)](https://aws.amazon.com/qldb)
+    - [Amazon Managed Blockchain](https://aws.amazon.com/managed-blockchain)
+    - [Amazon ElastiCache](https://aws.amazon.com/elasticache)
+    - [Amazon DynamoDB Accelerator (DAX)](https://aws.amazon.com/dynamodb/dax/)
+  - Module 5 summary
+    - [Cloud Storage on AWS](https://aws.amazon.com/products/storage)
+    - [AWS Storage Blog](https://aws.amazon.com/blogs/storage/)
+    - [Hands-On Tutorials: Storage](https://aws.amazon.com/getting-started/hands-on/?awsf.getting-started-category=category%23storage&awsf.getting-started-content-type=content-type%23hands-on)
+    - [AWS Customer Stories: Storage](https://aws.amazon.com/solutions/case-studies/?customer-references-cards.sort-by=item.additionalFields.publishedDate&customer-references-cards.sort-order=desc&awsf.customer-references-location=*all&awsf.customer-references-segment=*all&awsf.customer-references-product=product%23vpc%7Cproduct%23api-gateway%7Cproduct%23cloudfront%7Cproduct%23route53%7Cproduct%23directconnect%7Cproduct%23elb&awsf.customer-references-category=category%23storage)
+    - [AWS Database Migration Service](https://aws.amazon.com/dms/)
+    - [Databases on AWS](https://aws.amazon.com/products/databases)
+    - [Category Deep Dive: Databases](https://aws.amazon.com/getting-started/deep-dive-databases/)
+    - [AWS Database Blog](https://aws.amazon.com/blogs/database/)
+     -[AWS Customer Stories: Databases](https://aws.amazon.com/solutions/case-studies/?customer-references-cards.sort-by=item.additionalFields.publishedDate&customer-references-cards.sort-order=desc&awsf.customer-references-location=*all&awsf.customer-references-segment=*all&awsf.customer-references-product=product%23vpc%7Cproduct%23api-gateway%7Cproduct%23cloudfront%7Cproduct%23route53%7Cproduct%23directconnect%7Cproduct%23elb&awsf.customer-references-category=category%23databases)
+  - Module 5 quiz
+    - [Amazon S3 storage classes](https://aws.amazon.com/s3/storage-classes/)
+    - [Amazon EBS volumes](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ebs-volumes.html)
+    - [Amazon EFS: How it works](https://docs.aws.amazon.com/efs/latest/ug/how-it-works.html)
+    - [Amazon S3](https://aws.amazon.com/s3)
+    - [What is cloud object storage?](https://aws.amazon.com/what-is-cloud-object-storage/)
+    - [Amazon DynamoDB](https://aws.amazon.com/dynamodb)
+    - [Amazon Redshift](https://aws.amazon.com/redshift)
+- MODULE 6: SECURITY
+  - TODO: Module 6 introduction
