@@ -1,142 +1,145 @@
 # [AWS Cloud Practitioner Essentials](https://explore.skillbuilder.aws/learn/course/134/play/62437/aws-cloud-practitioner-essentials)
 - Directions
 - Introduction to AWS Cloud Practitioner Essentials
-- MODULE 1: INTRODUCTION TO AMAZON WEB SERVICES
-  - Module 1 introduction
-  - Cloud computing
-    - [AWS glossary](https://docs.aws.amazon.com/general/latest/gr/glos-chap.html)
-    - [Whitepaper: Overview of Amazon Web Services](https://d0.awsstatic.com/whitepapers/aws-overview.pdf)
-    - [AWS Cloud Essentials](https://aws.amazon.com/getting-started/cloud-essentials/)
-      - [Cloud Computing with AWS](https://aws.amazon.com/what-is-aws/?pg=cloudessentials)
-      - [Amazon Web Services Cloud](https://docs.aws.amazon.com/whitepapers/latest/aws-overview/amazon-web-services-cloud-platform.html)
-      - [Deploy a LAMP Web App on Amazon Lightsail](https://aws.amazon.com/getting-started/guides/deploy-lamp-lightsail/?pg=cloudessentials)
-      - [Types of cloud computing](https://docs.aws.amazon.com/whitepapers/latest/aws-overview/types-of-cloud-computing.html?pg=cloudessentials)
-      - ...
-    - [AWS Fundamentals: Overview](https://aws.amazon.com/getting-started/fundamentals-overview/)
-    - [What is cloud computing?](https://aws.amazon.com/what-is-cloud-computing/)
-    - [Types of cloud computing](https://aws.amazon.com/types-of-cloud-computing/)
-    - [Cloud computing with AWS](https://aws.amazon.com/what-is-aws/)
-  - Module 1 quiz
-- MODULE 2: COMPUTE IN THE CLOUD
-  - Module 2 introduction
-  - Amazon EC2 instance types
-  - Amazon EC2 pricing
-  - Scaling Amazon EC2
-  - Directing traffic with Elastic Load Balancing
-  - Messaging and queuing
-    - [Amazon SNS](https://aws.amazon.com/ru/sns/)
-  - Additional compute services
-    - [AWS Lambda](https://aws.amazon.com/ru/lambda/)
-    - [Amazon Elastic Container Service (Amazon ECS)](https://aws.amazon.com/ru/ecs/)
-    - [Docker](https://www.docker.com/)
-    - [Amazon Elastic Kubernetes Service (EKS)](https://aws.amazon.com/ru/eks/)
-    - [Kubernetes](https://kubernetes.io/)
-    - [AWS Fargate](https://aws.amazon.com/ru/fargate/)
-    - [Compute on AWS](https://aws.amazon.com/ru/products/compute/)
-  - Module 2 summary
-    - [Compute on AWS](https://aws.amazon.com/products/compute)
-    - [AWS Compute Blog](https://aws.amazon.com/ru/blogs/compute/)
-    - [Compute Services](https://docs.aws.amazon.com/whitepapers/latest/aws-overview/compute-services.html)
-    - [Hands-On Tutorials: Compute](https://aws.amazon.com/getting-started/hands-on/?awsf.getting-started-category=category%23compute&awsf.getting-started-content-type=content-type%23hands-on)
-    - [Category Deep Dive: Serverless](https://aws.amazon.com/getting-started/deep-dive-serverless/)
-    - [AWS Customer Stories: Serverless](https://aws.amazon.com/solutions/case-studies/?customer-references-cards.sort-by=item.additionalFields.publishedDate&customer-references-cards.sort-order=desc&awsf.customer-references-location=*all&awsf.customer-references-segment=*all&awsf.customer-references-product=product%23vpc%7Cproduct%23api-gateway%7Cproduct%23cloudfront%7Cproduct%23route53%7Cproduct%23directconnect%7Cproduct%23elb&awsf.customer-references-category=category%23serverless)
-  - Module 2 quiz
-    - [Amazon EC2 instance types](https://aws.amazon.com/ec2/instance-types/)
-    - [Amazon EC2 Reserved Instances](https://aws.amazon.com/ec2/pricing/reserved-instances/)
-    - [Amazon EC2 pricing](https://aws.amazon.com/ec2/pricing/)
-    - [Elastic Load Balancing](https://aws.amazon.com/elasticloadbalancing)
-    - [Amazon EC2 Auto Scaling](https://aws.amazon.com/ec2/autoscaling)
-    - [Amazon EKS](https://aws.amazon.com/eks)
-- MODULE 3: GLOBAL INFRASTRUCTURE AND RELIABILITY
-  - Module 3 introduction
-  - AWS global infrastructure
-    - [AWS global infrastructure](https://aws.amazon.com/about-aws/global-infrastructure)
-    - [Regions and Availability Zones](https://aws.amazon.com/about-aws/global-infrastructure/regions_az)
-  - Edge locations
-  - How to provision AWS resources
-  - Module 3 summary
-    - [Global Infrastructure](https://aws.amazon.com/about-aws/global-infrastructure/)
-    - [Interactive map of the AWS Global Infrastructure](https://www.infrastructure.aws/)
-    - [Regions and Availability Zones](https://aws.amazon.com/about-aws/global-infrastructure/regions_az)
-    - [AWS Networking and Content Delivery Blog](https://aws.amazon.com/blogs/networking-and-content-delivery/)
-    - [Tools to Build on AWS](https://aws.amazon.com/tools/)
-    - [AWS Customer Stories: Content Delivery](https://aws.amazon.com/solutions/case-studies/?customer-references-cards.sort-by=item.additionalFields.publishedDate&customer-references-cards.sort-order=desc&awsf.customer-references-location=*all&awsf.customer-references-segment=*all&awsf.customer-references-product=product%23vpc%7Cproduct%23api-gateway%7Cproduct%23cloudfront%7Cproduct%23route53%7Cproduct%23directconnect%7Cproduct%23elb&awsf.customer-references-category=category%23content-delivery)
-  - Module 3 quiz
-    - [AWS global infrastructure](https://aws.amazon.com/about-aws/global-infrastructure)
-    - [Regions and Availability Zones](https://aws.amazon.com/about-aws/global-infrastructure/regions_az)
-    - [Choosing Regions and Availability Zones](https://docs.aws.amazon.com/AmazonElastiCache/latest/mem-ug/RegionsAndAZs.html)
-    - [Amazon CloudFront](https://aws.amazon.com/cloudfront)
-    - [mazon CloudFront infrastructure](https://aws.amazon.com/cloudfront/features/?nc=sn&loc=2#Amazon_CloudFront_Infrastructure)
-    - [AWS Outposts](https://aws.amazon.com/outposts/)
-- MODULE 4: NETWORKING
-  - Module 4 introduction
-  - Connectivity to AWS
-    - [Amazon Virtual Private Cloud (Amazon VPC)](https://aws.amazon.com/vpc/)
-    - [AWS Direct Connect](https://aws.amazon.com/directconnect/)
-  - Subnets and network access control lists
-    - [network access control list (ACL)](https://docs.aws.amazon.com/vpc/latest/userguide/vpc-network-acls.html)
-    - [security group](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_SecurityGroups.html)
-    - [Network ACLs](https://docs.aws.amazon.com/vpc/latest/userguide/vpc-network-acls.html)
-  - Global Networking
-    - [Amazon Route 53](https://aws.amazon.com/route53)
-  - Module 4 summary
-    - [Networking and Content Delivery on AWS](https://aws.amazon.com/products/networking)
-    - [AWS Networking & Content Delivery Blog](https://aws.amazon.com/blogs/networking-and-content-delivery/)
-    - [Amazon Virtual Private Cloud](https://aws.amazon.com/vpc)
-    - [What is Amazon VPC?](https://docs.aws.amazon.com/vpc/latest/userguide/what-is-amazon-vpc.html)
-    - [How Amazon VPC works](https://docs.aws.amazon.com/vpc/latest/userguide/how-it-works.html)
-  - Module 4 quiz
-    - [Amazon VPC](https://aws.amazon.com/vpc)
-    - [VPCs and subnets](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_Subnets.html)
-    - [AWS Direct Connect](https://aws.amazon.com/directconnect)
-    - [Security groups for your VPC](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_SecurityGroups.html)
-    - [Internet gateways](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_Internet_Gateway.html)
-    - [Amazon Route 53](https://aws.amazon.com/route53)
-- MODULE 5: STORAGE AND DATABASES
-  - Module 5 introduction
-  - Instance stores and Amazon Elastic Block Store (Amazon EBS)
-    - [instance store](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/InstanceStorage.html)
-    - [Amazon Elastic Block Store (Amazon EBS)](https://aws.amazon.com/ebs)
-    - [EBS snapshot](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/EBSSnapshots.html)
-  - Amazon Simple Storage Service (Amazon S3)
-    - [Amazon Simple Storage Service (Amazon S3)](https://aws.amazon.com/s3/)
-    - [a range of storage classes](https://aws.amazon.com/s3/storage-classes)
-  - Amazon Elastic File System (Amazon EFS)
-    - [Amazon Elastic File System (Amazon EFS)](https://aws.amazon.com/efs/)
-  - Amazon Relational Database Service (Amazon RDS)
-    - [Amazon Relational Database Service (Amazon RDS)](https://aws.amazon.com/rds/)
-    - [Amazon Aurora](https://aws.amazon.com/rds/aurora/)
-  - Amazon DynamoDB
-    - [Amazon DynamoDB](https://aws.amazon.com/dynamodb/)
-  - Amazon Redshift
-    - [Amazon Redshift](https://aws.amazon.com/redshift)
-  - AWS Database Migration Service
-    - [AWS Database Migration Service (AWS DMS)](https://aws.amazon.com/dms/)
-    - [The source and target databases](https://aws.amazon.com/dms/resources)
-  - Additional database services
-    - [Amazon DocumentDB](https://aws.amazon.com/documentdb)
-    - [Amazon Neptune](https://aws.amazon.com/neptune)
-    - [Amazon Quantum Ledger Database (Amazon QLDB)](https://aws.amazon.com/qldb)
-    - [Amazon Managed Blockchain](https://aws.amazon.com/managed-blockchain)
-    - [Amazon ElastiCache](https://aws.amazon.com/elasticache)
-    - [Amazon DynamoDB Accelerator (DAX)](https://aws.amazon.com/dynamodb/dax/)
-  - Module 5 summary
-    - [Cloud Storage on AWS](https://aws.amazon.com/products/storage)
-    - [AWS Storage Blog](https://aws.amazon.com/blogs/storage/)
-    - [Hands-On Tutorials: Storage](https://aws.amazon.com/getting-started/hands-on/?awsf.getting-started-category=category%23storage&awsf.getting-started-content-type=content-type%23hands-on)
-    - [AWS Customer Stories: Storage](https://aws.amazon.com/solutions/case-studies/?customer-references-cards.sort-by=item.additionalFields.publishedDate&customer-references-cards.sort-order=desc&awsf.customer-references-location=*all&awsf.customer-references-segment=*all&awsf.customer-references-product=product%23vpc%7Cproduct%23api-gateway%7Cproduct%23cloudfront%7Cproduct%23route53%7Cproduct%23directconnect%7Cproduct%23elb&awsf.customer-references-category=category%23storage)
-    - [AWS Database Migration Service](https://aws.amazon.com/dms/)
-    - [Databases on AWS](https://aws.amazon.com/products/databases)
-    - [Category Deep Dive: Databases](https://aws.amazon.com/getting-started/deep-dive-databases/)
-    - [AWS Database Blog](https://aws.amazon.com/blogs/database/)
-     -[AWS Customer Stories: Databases](https://aws.amazon.com/solutions/case-studies/?customer-references-cards.sort-by=item.additionalFields.publishedDate&customer-references-cards.sort-order=desc&awsf.customer-references-location=*all&awsf.customer-references-segment=*all&awsf.customer-references-product=product%23vpc%7Cproduct%23api-gateway%7Cproduct%23cloudfront%7Cproduct%23route53%7Cproduct%23directconnect%7Cproduct%23elb&awsf.customer-references-category=category%23databases)
-  - Module 5 quiz
-    - [Amazon S3 storage classes](https://aws.amazon.com/s3/storage-classes/)
-    - [Amazon EBS volumes](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ebs-volumes.html)
-    - [Amazon EFS: How it works](https://docs.aws.amazon.com/efs/latest/ug/how-it-works.html)
-    - [Amazon S3](https://aws.amazon.com/s3)
-    - [What is cloud object storage?](https://aws.amazon.com/what-is-cloud-object-storage/)
-    - [Amazon DynamoDB](https://aws.amazon.com/dynamodb)
-    - [Amazon Redshift](https://aws.amazon.com/redshift)
-- MODULE 6: SECURITY
-  - TODO: Module 6 introduction
+
+## MODULE 1: INTRODUCTION TO AMAZON WEB SERVICES
+- Module 1 introduction
+- Cloud computing
+  - [AWS glossary](https://docs.aws.amazon.com/general/latest/gr/glos-chap.html)
+  - [Whitepaper: Overview of Amazon Web Services](https://d0.awsstatic.com/whitepapers/aws-overview.pdf)
+  - [AWS Cloud Essentials](https://aws.amazon.com/getting-started/cloud-essentials/)
+    - [Cloud Computing with AWS](https://aws.amazon.com/what-is-aws/?pg=cloudessentials)
+    - [Amazon Web Services Cloud](https://docs.aws.amazon.com/whitepapers/latest/aws-overview/amazon-web-services-cloud-platform.html)
+    - [Deploy a LAMP Web App on Amazon Lightsail](https://aws.amazon.com/getting-started/guides/deploy-lamp-lightsail/?pg=cloudessentials)
+    - [Types of cloud computing](https://docs.aws.amazon.com/whitepapers/latest/aws-overview/types-of-cloud-computing.html?pg=cloudessentials)
+    - ...
+  - [AWS Fundamentals: Overview](https://aws.amazon.com/getting-started/fundamentals-overview/)
+  - [What is cloud computing?](https://aws.amazon.com/what-is-cloud-computing/)
+  - [Types of cloud computing](https://aws.amazon.com/types-of-cloud-computing/)
+  - [Cloud computing with AWS](https://aws.amazon.com/what-is-aws/)
+- Module 1 quiz
+
+## MODULE 2: COMPUTE IN THE CLOUD
+- Module 2 introduction
+- Amazon EC2 instance types
+- Amazon EC2 pricing
+- Scaling Amazon EC2
+- Directing traffic with Elastic Load Balancing
+- Messaging and queuing
+  - [Amazon SNS](https://aws.amazon.com/ru/sns/)
+- Additional compute services
+  - [AWS Lambda](https://aws.amazon.com/ru/lambda/)
+  - [Amazon Elastic Container Service (Amazon ECS)](https://aws.amazon.com/ru/ecs/)
+  - [Docker](https://www.docker.com/)
+  - [Amazon Elastic Kubernetes Service (EKS)](https://aws.amazon.com/ru/eks/)
+  - [Kubernetes](https://kubernetes.io/)
+  - [AWS Fargate](https://aws.amazon.com/ru/fargate/)
+  - [Compute on AWS](https://aws.amazon.com/ru/products/compute/)
+- Module 2 summary
+  - [Compute on AWS](https://aws.amazon.com/products/compute)
+  - [AWS Compute Blog](https://aws.amazon.com/ru/blogs/compute/)
+  - [Compute Services](https://docs.aws.amazon.com/whitepapers/latest/aws-overview/compute-services.html)
+  - [Hands-On Tutorials: Compute](https://aws.amazon.com/getting-started/hands-on/?awsf.getting-started-category=category%23compute&awsf.getting-started-content-type=content-type%23hands-on)
+  - [Category Deep Dive: Serverless](https://aws.amazon.com/getting-started/deep-dive-serverless/)
+  - [AWS Customer Stories: Serverless](https://aws.amazon.com/solutions/case-studies/?customer-references-cards.sort-by=item.additionalFields.publishedDate&customer-references-cards.sort-order=desc&awsf.customer-references-location=*all&awsf.customer-references-segment=*all&awsf.customer-references-product=product%23vpc%7Cproduct%23api-gateway%7Cproduct%23cloudfront%7Cproduct%23route53%7Cproduct%23directconnect%7Cproduct%23elb&awsf.customer-references-category=category%23serverless)
+- Module 2 quiz
+  - [Amazon EC2 instance types](https://aws.amazon.com/ec2/instance-types/)
+  - [Amazon EC2 Reserved Instances](https://aws.amazon.com/ec2/pricing/reserved-instances/)
+  - [Amazon EC2 pricing](https://aws.amazon.com/ec2/pricing/)
+  - [Elastic Load Balancing](https://aws.amazon.com/elasticloadbalancing)
+  - [Amazon EC2 Auto Scaling](https://aws.amazon.com/ec2/autoscaling)
+  - [Amazon EKS](https://aws.amazon.com/eks)
+
+## MODULE 3: GLOBAL INFRASTRUCTURE AND RELIABILITY
+- Module 3 introduction
+- AWS global infrastructure
+  - [AWS global infrastructure](https://aws.amazon.com/about-aws/global-infrastructure)
+  - [Regions and Availability Zones](https://aws.amazon.com/about-aws/global-infrastructure/regions_az)
+- Edge locations
+- How to provision AWS resources
+- Module 3 summary
+  - [Global Infrastructure](https://aws.amazon.com/about-aws/global-infrastructure/)
+  - [Interactive map of the AWS Global Infrastructure](https://www.infrastructure.aws/)
+  - [Regions and Availability Zones](https://aws.amazon.com/about-aws/global-infrastructure/regions_az)
+  - [AWS Networking and Content Delivery Blog](https://aws.amazon.com/blogs/networking-and-content-delivery/)
+  - [Tools to Build on AWS](https://aws.amazon.com/tools/)
+  - [AWS Customer Stories: Content Delivery](https://aws.amazon.com/solutions/case-studies/?customer-references-cards.sort-by=item.additionalFields.publishedDate&customer-references-cards.sort-order=desc&awsf.customer-references-location=*all&awsf.customer-references-segment=*all&awsf.customer-references-product=product%23vpc%7Cproduct%23api-gateway%7Cproduct%23cloudfront%7Cproduct%23route53%7Cproduct%23directconnect%7Cproduct%23elb&awsf.customer-references-category=category%23content-delivery)
+- Module 3 quiz
+  - [AWS global infrastructure](https://aws.amazon.com/about-aws/global-infrastructure)
+  - [Regions and Availability Zones](https://aws.amazon.com/about-aws/global-infrastructure/regions_az)
+  - [Choosing Regions and Availability Zones](https://docs.aws.amazon.com/AmazonElastiCache/latest/mem-ug/RegionsAndAZs.html)
+  - [Amazon CloudFront](https://aws.amazon.com/cloudfront)
+  - [mazon CloudFront infrastructure](https://aws.amazon.com/cloudfront/features/?nc=sn&loc=2#Amazon_CloudFront_Infrastructure)
+  - [AWS Outposts](https://aws.amazon.com/outposts/)
+
+## MODULE 4: NETWORKING
+- Module 4 introduction
+- Connectivity to AWS
+  - [Amazon Virtual Private Cloud (Amazon VPC)](https://aws.amazon.com/vpc/)
+  - [AWS Direct Connect](https://aws.amazon.com/directconnect/)
+- Subnets and network access control lists
+  - [network access control list (ACL)](https://docs.aws.amazon.com/vpc/latest/userguide/vpc-network-acls.html)
+  - [security group](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_SecurityGroups.html)
+  - [Network ACLs](https://docs.aws.amazon.com/vpc/latest/userguide/vpc-network-acls.html)
+- Global Networking
+  - [Amazon Route 53](https://aws.amazon.com/route53)
+- Module 4 summary
+  - [Networking and Content Delivery on AWS](https://aws.amazon.com/products/networking)
+  - [AWS Networking & Content Delivery Blog](https://aws.amazon.com/blogs/networking-and-content-delivery/)
+  - [Amazon Virtual Private Cloud](https://aws.amazon.com/vpc)
+  - [What is Amazon VPC?](https://docs.aws.amazon.com/vpc/latest/userguide/what-is-amazon-vpc.html)
+  - [How Amazon VPC works](https://docs.aws.amazon.com/vpc/latest/userguide/how-it-works.html)
+- Module 4 quiz
+  - [Amazon VPC](https://aws.amazon.com/vpc)
+  - [VPCs and subnets](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_Subnets.html)
+  - [AWS Direct Connect](https://aws.amazon.com/directconnect)
+  - [Security groups for your VPC](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_SecurityGroups.html)
+  - [Internet gateways](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_Internet_Gateway.html)
+  - [Amazon Route 53](https://aws.amazon.com/route53)
+
+## MODULE 5: STORAGE AND DATABASES
+- Module 5 introduction
+- Instance stores and Amazon Elastic Block Store (Amazon EBS)
+  - [instance store](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/InstanceStorage.html)
+  - [Amazon Elastic Block Store (Amazon EBS)](https://aws.amazon.com/ebs)
+  - [EBS snapshot](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/EBSSnapshots.html)
+- Amazon Simple Storage Service (Amazon S3)
+  - [Amazon Simple Storage Service (Amazon S3)](https://aws.amazon.com/s3/)
+  - [a range of storage classes](https://aws.amazon.com/s3/storage-classes)
+- Amazon Elastic File System (Amazon EFS)
+  - [Amazon Elastic File System (Amazon EFS)](https://aws.amazon.com/efs/)
+- Amazon Relational Database Service (Amazon RDS)
+  - [Amazon Relational Database Service (Amazon RDS)](https://aws.amazon.com/rds/)
+  - [Amazon Aurora](https://aws.amazon.com/rds/aurora/)
+- Amazon DynamoDB
+  - [Amazon DynamoDB](https://aws.amazon.com/dynamodb/)
+- Amazon Redshift
+  - [Amazon Redshift](https://aws.amazon.com/redshift)
+- AWS Database Migration Service
+  - [AWS Database Migration Service (AWS DMS)](https://aws.amazon.com/dms/)
+  - [The source and target databases](https://aws.amazon.com/dms/resources)
+- Additional database services
+  - [Amazon DocumentDB](https://aws.amazon.com/documentdb)
+  - [Amazon Neptune](https://aws.amazon.com/neptune)
+  - [Amazon Quantum Ledger Database (Amazon QLDB)](https://aws.amazon.com/qldb)
+  - [Amazon Managed Blockchain](https://aws.amazon.com/managed-blockchain)
+  - [Amazon ElastiCache](https://aws.amazon.com/elasticache)
+  - [Amazon DynamoDB Accelerator (DAX)](https://aws.amazon.com/dynamodb/dax/)
+- Module 5 summary
+  - [Cloud Storage on AWS](https://aws.amazon.com/products/storage)
+  - [AWS Storage Blog](https://aws.amazon.com/blogs/storage/)
+  - [Hands-On Tutorials: Storage](https://aws.amazon.com/getting-started/hands-on/?awsf.getting-started-category=category%23storage&awsf.getting-started-content-type=content-type%23hands-on)
+  - [AWS Customer Stories: Storage](https://aws.amazon.com/solutions/case-studies/?customer-references-cards.sort-by=item.additionalFields.publishedDate&customer-references-cards.sort-order=desc&awsf.customer-references-location=*all&awsf.customer-references-segment=*all&awsf.customer-references-product=product%23vpc%7Cproduct%23api-gateway%7Cproduct%23cloudfront%7Cproduct%23route53%7Cproduct%23directconnect%7Cproduct%23elb&awsf.customer-references-category=category%23storage)
+  - [AWS Database Migration Service](https://aws.amazon.com/dms/)
+  - [Databases on AWS](https://aws.amazon.com/products/databases)
+  - [Category Deep Dive: Databases](https://aws.amazon.com/getting-started/deep-dive-databases/)
+  - [AWS Database Blog](https://aws.amazon.com/blogs/database/)
+   -[AWS Customer Stories: Databases](https://aws.amazon.com/solutions/case-studies/?customer-references-cards.sort-by=item.additionalFields.publishedDate&customer-references-cards.sort-order=desc&awsf.customer-references-location=*all&awsf.customer-references-segment=*all&awsf.customer-references-product=product%23vpc%7Cproduct%23api-gateway%7Cproduct%23cloudfront%7Cproduct%23route53%7Cproduct%23directconnect%7Cproduct%23elb&awsf.customer-references-category=category%23databases)
+- Module 5 quiz
+  - [Amazon S3 storage classes](https://aws.amazon.com/s3/storage-classes/)
+  - [Amazon EBS volumes](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ebs-volumes.html)
+  - [Amazon EFS: How it works](https://docs.aws.amazon.com/efs/latest/ug/how-it-works.html)
+  - [Amazon S3](https://aws.amazon.com/s3)
+  - [What is cloud object storage?](https://aws.amazon.com/what-is-cloud-object-storage/)
+  - [Amazon DynamoDB](https://aws.amazon.com/dynamodb)
+  - [Amazon Redshift](https://aws.amazon.com/redshift)
