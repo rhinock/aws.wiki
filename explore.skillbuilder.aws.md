@@ -143,3 +143,42 @@
   - [What is cloud object storage?](https://aws.amazon.com/what-is-cloud-object-storage/)
   - [Amazon DynamoDB](https://aws.amazon.com/dynamodb)
   - [Amazon Redshift](https://aws.amazon.com/redshift)
+
+## MODULE 6: SECURITY
+- Module 6 introduction
+- Shared responsibility model
+  - [AWS shared responsibility model](https://aws.amazon.com/compliance/shared-responsibility-model/)
+- User permissions and access
+  - [AWS Identity and Access Management (IAM)](https://aws.amazon.com/iam/)
+  - [root user](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_root-user.html)
+  - [IAM group](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_groups.html)
+  - [IAM roles](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles.html)
+  - [multi-factor authentication](https://aws.amazon.com/iam/features/mfa/)
+- AWS Organizations
+  - [AWS Organizations](https://aws.amazon.com/organizations)
+  - [service control policies (SCPs)](https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_policies_scps.html)
+  - [Attaching SCPs](https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_policies_scps_attach.html)
+- Compliance
+  - [AWS Artifact](https://aws.amazon.com/artifact)
+  - [Customer Compliance Center](https://aws.amazon.com/compliance/customer-center/)
+- Denial-of-service attacks
+  - [AWS Shield](https://aws.amazon.com/shield)
+- Additional security services
+  - [AWS Key Management Service (AWS KMS)](https://aws.amazon.com/kms)
+  - [AWS WAF](https://aws.amazon.com/waf)
+  - [web access control list (ACL)](https://docs.aws.amazon.com/waf/latest/developerguide/web-acl.html)
+  - [Amazon Inspector](https://aws.amazon.com/inspector/)
+  - [Amazon GuardDuty](https://aws.amazon.com/guardduty)
+- Module 6 summary
+  - [Security, Identity, and Compliance on AWS](https://aws.amazon.com/products/security)
+  - [Whitepaper: Introduction to AWS Security](https://docs.aws.amazon.com/whitepapers/latest/introduction-aws-security/welcome.html)
+  - [Whitepaper: Amazon Web Services - Overview of Security Processes](https://docs.aws.amazon.com/whitepapers/latest/aws-overview-security-processes/aws-overview-security-processes.pdf)
+  - [AWS Security Blog](https://aws.amazon.com/blogs/security/)
+  - [AWS Compliance](https://aws.amazon.com/compliance)
+  - [AWS Customer Stories: Security, Identity, and Compliance](https://aws.amazon.com/solutions/case-studies/?customer-references-cards.sort-by=item.additionalFields.publishedDate&customer-references-cards.sort-order=desc&awsf.customer-references-location=*all&awsf.customer-references-segment=*all&awsf.customer-references-product=product%23vpc%7Cproduct%23api-gateway%7Cproduct%23cloudfront%7Cproduct%23route53%7Cproduct%23directconnect%7Cproduct%23elb&awsf.customer-references-category=category%23security-identity-compliance)
+- Module 6 quiz
+  - [AWS IAM: Policies and permissions](https://docs.aws.amazon.com/IAM/latest/UserGuide/access_policies.html)
+  - [IAM roles](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles.html)
+  - [Security best practices in IAM](https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html)
+  - [AWS Shield](https://aws.amazon.com/shield/)
+  - [AWS KMS](https://aws.amazon.com/kms/)
