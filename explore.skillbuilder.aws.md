@@ -204,3 +204,42 @@
 - Module 7 quiz
   - [Amazon CloudWatch](https://aws.amazon.com/cloudwatch)
   - [AWS Trusted Advisor](https://aws.amazon.com/premiumsupport/technology/trusted-advisor)
+
+## MODULE 8: PRICING AND SUPPORT
+- Module 8 introduction
+- AWS Free Tier
+  - [AWS Free Tier](https://aws.amazon.com/free/)
+- AWS pricing concepts
+  - [AWS Pricing Calculator](https://calculator.aws/#/)
+  - [AWS Lambda pricing](https://aws.amazon.com/lambda/pricing/)
+  - [Amazon EC2 pricing](https://aws.amazon.com/ec2/pricing/)
+  - [Amazon S3 pricing](https://aws.amazon.com/s3/pricing/)
+- Billing dashboard
+  - [AWS Billing & Cost Management dashboard](https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/billing-what-is.html)
+  - [AWS Cost and Usage Reports](https://docs.aws.amazon.com/cur/latest/userguide/what-is-cur.html)
+- Consolidated billing
+  - [consolidated billing](https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/consolidated-billing.html)
+- AWS Budgets
+  - [AWS Budgets](https://aws.amazon.com/aws-cost-management/aws-budgets)
+- AWS Cost Explorer
+  - [AWS Cost Explorer](https://aws.amazon.com/aws-cost-management/aws-cost-explorer/)
+- AWS Support plans
+  - [Support plans](https://aws.amazon.com/premiumsupport/plans/)
+  - [AWS Support](https://aws.amazon.com/premiumsupport/plans/)
+  - [Compare AWS Support plans](https://aws.amazon.com/premiumsupport/plans/)
+- AWS Marketplace
+  - [AWS Marketplace](https://aws.amazon.com/marketplace)
+- Module 8 summary
+  - [AWS Pricing](https://aws.amazon.com/pricing)
+  - [AWS Free Tier](https://aws.amazon.com/free)
+  - [AWS Cost Management](https://aws.amazon.com/aws-cost-management/)
+  - [Whitepaper: How AWS Pricing Works](https://d1.awsstatic.com/whitepapers/aws_pricing_overview.pdf)
+  - [Whitepaper: Introduction to AWS Economics](https://d1.awsstatic.com/whitepapers/introduction-to-aws-cloud-economics-final.pdf)
+  - [AWS Support](https://aws.amazon.com/premiumsupport)
+  - [AWS Knowledge Center](https://aws.amazon.com/premiumsupport/knowledge-center/)
+- Module 8 quiz
+  - [Consolidated billing for AWS Organizations](https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/consolidated-billing.html)
+  - [AWS Cost Explorer](https://aws.amazon.com/aws-cost-management/aws-cost-explorer/)
+  - [AWS Budgets](https://aws.amazon.com/aws-cost-management/aws-budgets)
+  - [Compare AWS Support plans](https://aws.amazon.com/premiumsupport/plans/)
+  - [AWS Marketplace](https://aws.amazon.com/marketplace)
