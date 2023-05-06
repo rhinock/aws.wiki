@@ -182,3 +182,25 @@
   - [Security best practices in IAM](https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html)
   - [AWS Shield](https://aws.amazon.com/shield/)
   - [AWS KMS](https://aws.amazon.com/kms/)
+
+## MODULE 7: MONITORING AND ANALYTICS
+- Module 7 introduction
+- Amazon CloudWatch
+  - [Amazon CloudWatch](https://aws.amazon.com/cloudwatch/)
+  - [metrics](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/working_with_metrics.html)
+  - [alarms](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/AlarmThatSendsEmail.html)
+  - [dashboard](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/CloudWatch_Dashboards.html)
+- AWS CloudTrail
+  - [AWS CloudTrail](https://aws.amazon.com/cloudtrail/)
+  - [CloudTrail Insights](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/logging-insights-events-with-cloudtrail.html)
+- AWS Trusted Advisor
+  - [AWS Trusted Advisor](https://aws.amazon.com/premiumsupport/technology/trusted-advisor/)
+- Module 7 summary
+  - [Management and Governance on AWS](https://aws.amazon.com/products/management-tools)
+  - [Monitoring and Observability](https://aws.amazon.com/products/management-tools/use-cases/monitoring-and-observability/)
+  - [Configuration, Compliance, and Auditing](https://aws.amazon.com/products/management-tools/use-cases/configuration-compliance-and-auditing/)
+  - [AWS Management & Governance Blog](https://aws.amazon.com/blogs/mt/)
+  - [Whitepaper: AWS Governance at Scale](https://docs.aws.amazon.com/whitepapers/latest/aws-governance-at-scale/introduction.html)
+- Module 7 quiz
+  - [Amazon CloudWatch](https://aws.amazon.com/cloudwatch)
+  - [AWS Trusted Advisor](https://aws.amazon.com/premiumsupport/technology/trusted-advisor)
