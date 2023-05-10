@@ -272,3 +272,20 @@
   - [6 Strategies for Migrating Applications to the Cloud](https://aws.amazon.com/blogs/enterprise-strategy/6-strategies-for-migrating-applications-to-the-cloud/)
   - [AWS Snow Family](https://aws.amazon.com/snow)
   - [Amazon Lex](https://aws.amazon.com/lex)
+
+## MODULE 10: THE CLOUD JOURNEY
+- Module 10 introduction
+- The AWS Well-Architected Framework
+  - [AWS Well-Architected Framework](https://d1.awsstatic.com/whitepapers/architecture/AWS_Well-Architected_Framework.pdf)
+  - [Whitepaper: AWS Well-Architected Framework](https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html)
+- Benefits of the AWS Cloud
+  - [Six advantages of cloud computing](https://docs.aws.amazon.com/whitepapers/latest/aws-overview/six-advantages-of-cloud-computing.html)
+- Module 10 summary
+  - [AWS Well-Architected](https://aws.amazon.com/architecture/well-architected/)
+  - [AWS Well-Architected Framework](https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html)
+  - [AWS Architecture Center](https://aws.amazon.com/architecture)
+  - [Six Advantages of Cloud Computing](https://docs.aws.amazon.com/whitepapers/latest/aws-overview/six-advantages-of-cloud-computing.html)
+  - [AWS Architecture Blog](https://aws.amazon.com/blogs/architecture)
+- Module 10 quiz
+  - [AWS Well-Architected Framework](https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html)
+  - [Six advantages of cloud computing](https://docs.aws.amazon.com/whitepapers/latest/aws-overview/six-advantages-of-cloud-computing.html)
