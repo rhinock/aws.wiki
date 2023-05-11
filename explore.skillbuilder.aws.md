@@ -293,7 +293,7 @@
 ## MODULE 11: AWS CERTIFIED CLOUD PRACTITIONER BASICS
 - Module 11 introduction
 - Exam details
-  - [Exam Guide](https://d1.awsstatic.com/training-and-certification/docs-cloud-practitioner/AWS-Certified-Cloud-Practitioner_Exam-Guide.pdf)
+  + [Exam Guide](https://d1.awsstatic.com/training-and-certification/docs-cloud-practitioner/AWS-Certified-Cloud-Practitioner_Exam-Guide.pdf)
   - [AWS Certified Cloud Practitioner website](https://aws.amazon.com/certification/certified-cloud-practitioner/)
   - [Overview of Amazon Web Services](https://d1.awsstatic.com/whitepapers/aws-overview.pdf)
   - [How AWS Pricing Works](http://d1.awsstatic.com/whitepapers/aws_pricing_overview.pdf)
