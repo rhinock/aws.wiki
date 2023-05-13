@@ -379,4 +379,4 @@
   - [Amazon SQS](https://aws.amazon.com/sqs)
 
 # Appendix
-- AWS Ramp-Up Guide: Cloud Essentials(chrome-extension://efaidnbmnnnibpcajpcglclefindmkaj/https://d1.awsstatic.com/training-and-certification/ramp-up_guides/Ramp-Up_Guide_CloudPractitioner.pdf)
+- AWS Ramp-Up Guide: Cloud Essentials(https://d1.awsstatic.com/training-and-certification/ramp-up_guides/Ramp-Up_Guide_CloudPractitioner.pdf)
