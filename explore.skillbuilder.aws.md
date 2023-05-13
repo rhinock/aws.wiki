@@ -341,5 +341,5 @@
     - [Amazon CloudFront](https://aws.amazon.com/cloudfront/)
     - [Multi-Factor Authentication (MFA) for IAM](https://aws.amazon.com/iam/features/mfa/)
     - [What Is AWS CloudTrail?](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-user-guide.html)
-    - [Monitoring Amazon SNS topics using CloudWatch]https://docs.aws.amazon.com/sns/latest/dg/sns-monitoring-using-cloudwatch.html)
+    - [Monitoring Amazon SNS topics using CloudWatch](https://docs.aws.amazon.com/sns/latest/dg/sns-monitoring-using-cloudwatch.html)
     - [AWS Acceptable Use Policy](https://aws.amazon.com/aup/)
