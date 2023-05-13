@@ -377,3 +377,6 @@
   - [AWS Lambda](https://aws.amazon.com/lambda)
   - [Amazon CloudFront](https://aws.amazon.com/cloudfront)
   - [Amazon SQS](https://aws.amazon.com/sqs)
+
+# Appendix
+- AWS Ramp-Up Guide: Cloud Essentials(chrome-extension://efaidnbmnnnibpcajpcglclefindmkaj/https://d1.awsstatic.com/training-and-certification/ramp-up_guides/Ramp-Up_Guide_CloudPractitioner.pdf)
