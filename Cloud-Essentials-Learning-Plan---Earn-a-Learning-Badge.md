@@ -1,0 +1,1 @@
+# Cloud Essentials Learning Plan - Earn a Learning Badge(https://explore.skillbuilder.aws/learn/lp/82/cloud-essentials-learning-plan-earn-a-learning-badge)
