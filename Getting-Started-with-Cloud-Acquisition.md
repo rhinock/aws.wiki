@@ -35,3 +35,5 @@
   - [Our planet](https://www.aboutamazon.com/planet)
   - [Sustainability Question Bank](https://sustainability.aboutamazon.com/our-approach/frequently-asked-questions)
   - [Sustainability report](https://sustainability.aboutamazon.com/pdfBuilderDownload?name=sustainability-all-in-september-2020)
+  - [AWS Sustainability FAQ](https://explore.skillbuilder.aws/files/a/w/aws_prod1_docebosaas_com/1684188000/Qqu9FTyFL8BEwYiLZ8lhuQ/tincan/8186b185b15c3720c965d35ff440903ac1005a66/assets/qj7afXgiz73ATJ_g_btZhmHAZqhKEAHF8-AWS%20Sustainability%20FAQ.pdf)
+  - TODO: Governance and Operationalization
